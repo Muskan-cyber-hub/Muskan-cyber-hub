@@ -1,42 +1,52 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:434343,100:000000&height=200&section=header&text=Muskan&fontSize=45&fontColor=00ffcc&desc=Final-Year%20IT%20Student%20%7C%20Cybersecurity%20%7C%20Content%20Creator%20%7C%20Amazon%20KDP&descAlignY=65" alt="Banner" />
-</p>
+
+
+<!-- HEADER BANNER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:004d40,100:00bfa5&height=200&section=header&text=Muskan&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Final-Year%20IT%20Student%20%7C%20Cybersecurity%20%7C%20Content%20Creator%20%7C%20Amazon%20KDP&descAlignY=60&descSize=16" width="100%" />
+</div>
 
 <h1 align="center">Hi 👋 I'm Muskan</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FFCC&center=true&vCenter=true&width=550&lines=Final-Year+Information+Technology+(IT)+Student;Cybersecurity+%26+Network+Security+Enthusiast;Content+Creator+%26+Digital+Educator;Amazon+Kindle+Direct+Publisher+(KDP)" alt="Typing SVG" />
-</p>
+<!-- TYPING ANIMATION -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00BFA5&center=true&vCenter=true&width=650&lines=Final-Year+IT+Student+%7C+Minor+in+Cybersecurity;Securing+Networks+%26+Hunting+Vulnerabilities;Packet+Analysis+%7C+Penetration+Testing+%7C+Linux;Content+Creator+%26+Amazon+KDP+Publisher" alt="Typing SVG" />
+  </a>
+</div>
 
-<p align="center">
+<!-- SOCIAL BADGES -->
+<div align="center">
   <a href="mailto:your.email@example.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/Muskan-cyber-hub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=0e75b6" alt="Profile Views" />
-</p>
+  <img src="https://komarev.com/ghpvc/?username=Muskan-cyber-hub&color=00bfa5&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
 
 ---
 
-# 💫 About Me
+### 👨‍💻 `whoami` — System Profile
 
-<pre><code>class Muskan:
+```python
+class Muskan:
     def __init__(self):
         self.name = "Muskan"
-        self.role = "Final-Year IT Student & Cybersecurity Enthusiast"
-        self.focus = [
-            "Network Security",
-            "Vulnerability Assessment",
-            "Secure Software Development",
-            "Linux",
-            "Python",
-            "Content Creation",
-            "Amazon Kindle Publishing"
+        self.location = "Pakistan 🇵🇰"
+        self.role = "Final-Year IT Student (Minor in Cybersecurity)"
+        self.core_domains = [
+            "Network Security & Packet Analysis",
+            "Vulnerability Assessment & Pentesting",
+            "AI-Assisted Threat Detection",
+            "Secure Software Development"
+        ]
+        self.creative_ventures = [
+            "Content Creation & Digital Education",
+            "Amazon KDP Independent Publishing"
         ]
 
     def currently_learning(self):
@@ -45,7 +55,12 @@
             "OWASP Top 10",
             "Enterprise Networking",
             "Cybersecurity Labs"
-        ]</code></pre>
+        ]
+
+    def current_mission(self):
+        return "Bridging enterprise networking fundamentals with offensive & defensive security labs."
+
+```
 
 - 🎓 Final-Year Information Technology (IT) Student
 - 🛡️ Minor in Cybersecurity
